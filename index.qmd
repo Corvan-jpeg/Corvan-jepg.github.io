@@ -1,0 +1,22 @@
+---
+title: "Corvan Chua | SIT Applied Computing"
+---
+
+::: {style="float:left; position: relative; top: 0px"}
+![](image3.jpeg){height="180px" style="margin-right: 20px; border-radius: 15px;"}
+:::
+
+Welcome to my digital portfolio! My name is **Corvan**, and I am currently a Year 2 student at the **Singapore Institute of Technology (SIT)**. I have a strong background Fintech Field, as well as an understanding in Full Stack, Cloud, Data etc.
+
+Before joining SIT, I completed my Diploma at Nanyang Polytechnic, where I developed a fascination for how technology can solve urban challenges. This website is a space for me to document my projects, share data insights, and reflect on my learning journey.
+
+Outside of academics, I am an avid cyclist and a coffee enthusiast. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/corvanchua7503/) or check out my code on [GitHub](https://github.com/Corvan-jpeg).
+
+---
+
+### Featured Video: Life at SIT
+To give you a glimpse of my campus life, here is a short highlight of our recent orientation:
+
+{{< video https://www.youtube.com/watch?v=rphrFDf00mk width="600" height="400" >}}
+
+\

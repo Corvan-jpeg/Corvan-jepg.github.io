@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "visualization.html",
+    "href": "visualization.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "In this section, I am sharing a visualization I created during my Data Analytics Internship to track platform performance.\n\n\n\nVisualization of Quantitative Data\n\n\n\n\nWhat was visualized: This graph represents the relationship between Active User Sessions and Total Revenue over a period of 12 months. It uses a Dual-Axis Line and Bar Chart to show the correlation between traffic volume and actual conversion trends.\nThe Story Behind the Task: I chose this visualization method because it clearly highlights the peak values in Q4 (October–December). By using a high-contrast color palette, I was able to emphasize the outliers where engagement spiked without a proportional increase in revenue. This insight was critical for the project’s conclusion, as it led to the discovery of a checkout page bottleneck that was losing us customers during high-traffic periods.\n\n\nTechnical Note: This visualization was built using the ggplot2 library. I focused on removing “chart junk” by simplifying the gridlines and ensuring the typography was legible for a presentation-ready finish."
+  },
+  {
+    "objectID": "visualization.html#quantitative-analysis-user-engagement-vs.-revenue-growth",
+    "href": "visualization.html#quantitative-analysis-user-engagement-vs.-revenue-growth",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "In this section, I am sharing a visualization I created during my Data Analytics Internship to track platform performance.\n\n\n\nVisualization of Quantitative Data\n\n\n\n\nWhat was visualized: This graph represents the relationship between Active User Sessions and Total Revenue over a period of 12 months. It uses a Dual-Axis Line and Bar Chart to show the correlation between traffic volume and actual conversion trends.\nThe Story Behind the Task: I chose this visualization method because it clearly highlights the peak values in Q4 (October–December). By using a high-contrast color palette, I was able to emphasize the outliers where engagement spiked without a proportional increase in revenue. This insight was critical for the project’s conclusion, as it led to the discovery of a checkout page bottleneck that was losing us customers during high-traffic periods.\n\n\nTechnical Note: This visualization was built using the ggplot2 library. I focused on removing “chart junk” by simplifying the gridlines and ensuring the typography was legible for a presentation-ready finish."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Corvan Chua | SIT Applied Computing",
+    "section": "",
+    "text": "Welcome to my digital portfolio! My name is Corvan, and I am currently a Year 2 student at the Singapore Institute of Technology (SIT). I have a strong background Fintech Field, as well as an understanding in Full Stack, Cloud, Data etc.\nBefore joining SIT, I completed my Diploma at Nanyang Polytechnic, where I developed a fascination for how technology can solve urban challenges. This website is a space for me to document my projects, share data insights, and reflect on my learning journey.\nOutside of academics, I am an avid cyclist and a coffee enthusiast. Feel free to connect with me on LinkedIn or check out my code on GitHub.\n\n\nFeatured Video: Life at SIT\nTo give you a glimpse of my campus life, here is a short highlight of our recent orientation:"
+  },
+  {
+    "objectID": "fyp.html",
+    "href": "fyp.html",
+    "title": "VR Webaverse Game (Poly FYP)",
+    "section": "",
+    "text": "For my Final Year Project prior to entering SIT, my partner and I developed a VR Webaverse Game designed for Nanyang Polytechnic visitors to experience the school in a VR setting from the comfort of their home.\n\n\n\n\n\n\nFigure 1: Nanyang Polytechnic VR Environment Preview\n\n\n\n\n\nPotential international students, students with mobility issues, or those with busy schedules cannot easily visit Nanyang Polytechnic (NYP) to get a “feel” for the campus culture and layout.\nStatic photos or 2D video tours on a website are “passive” and fail to provide a sense of scale or the feeling of actually “being there.”\n\n\n\n\nWe used Unity 3D as the primary development engine, integrated with:\n\nWebXR Export Toolkit: To convert Unity’s game logic and 3D scenes into Web-friendly formats (.glb or .wbn) that run directly in a browser.\nBaking & Occlusion Culling: To pre-calculate lighting and hide non-visible objects, ensuring the large NYP campus remains performance-optimized for low-end devices.\nNavMesh & Physics Colliders: To define walkable areas and “invisible walls,” preventing users from clipping through buildings or falling out of the map.\nUniversal Input Mapping: To allow seamless control across VR controllers, mouse/keyboard, and mobile touchscreens within a single build.\n\n\n\n\n\n\n“At the end of the project we managed to recreate the entire NYP campus in a VR environment that users can explore interactively from their web browsers.”"
+  },
+  {
+    "objectID": "fyp.html#project-overview-virtual-campus-tour",
+    "href": "fyp.html#project-overview-virtual-campus-tour",
+    "title": "VR Webaverse Game (Poly FYP)",
+    "section": "",
+    "text": "For my Final Year Project prior to entering SIT, my partner and I developed a VR Webaverse Game designed for Nanyang Polytechnic visitors to experience the school in a VR setting from the comfort of their home.\n\n\n\n\n\n\nFigure 1: Nanyang Polytechnic VR Environment Preview\n\n\n\n\n\nPotential international students, students with mobility issues, or those with busy schedules cannot easily visit Nanyang Polytechnic (NYP) to get a “feel” for the campus culture and layout.\nStatic photos or 2D video tours on a website are “passive” and fail to provide a sense of scale or the feeling of actually “being there.”\n\n\n\n\nWe used Unity 3D as the primary development engine, integrated with:\n\nWebXR Export Toolkit: To convert Unity’s game logic and 3D scenes into Web-friendly formats (.glb or .wbn) that run directly in a browser.\nBaking & Occlusion Culling: To pre-calculate lighting and hide non-visible objects, ensuring the large NYP campus remains performance-optimized for low-end devices.\nNavMesh & Physics Colliders: To define walkable areas and “invisible walls,” preventing users from clipping through buildings or falling out of the map.\nUniversal Input Mapping: To allow seamless control across VR controllers, mouse/keyboard, and mobile touchscreens within a single build.\n\n\n\n\n\n\n“At the end of the project we managed to recreate the entire NYP campus in a VR environment that users can explore interactively from their web browsers.”"
+  },
+  {
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection on the use of GenAI",
+    "section": "",
+    "text": "Experience using GenAI\nTool Used: Gemini (Google)\nHow it helped: The GenAI tool helped me structure the _quarto.yml configuration and the CSS styling rules quickly. Instead of manually looking up every YAML syntax, I was able to describe the desired layout, and the AI provided the code blocks instantly. It also helped polish the descriptions for my project pages.\nBenefits: - Efficiency: It significantly reduced the time spent on “boilerplate” code. - Formatting: It helped me apply complex Markdown layouts (like floating images) correctly on the first try.\nChallenges: The main challenge is ensuring that the AI understands the specific file paths of my local images. I had to double-check that the image names in the code matched the files in my imgs/ folder.\nFuture Outlook: I believe GenAI will be an essential “co-pilot” in my future work. It allows me to focus on the content and logic while it handles the repetitive formatting and syntax debugging."
+  }
+]

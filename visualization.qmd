@@ -1,0 +1,20 @@
+---
+title: "Data Visualization"
+format: html
+---
+
+## Quantitative Analysis: User Engagement vs. Revenue Growth
+
+In this section, I am sharing a visualization I created during my Data Analytics Internship to track platform performance.
+
+![Visualization of Quantitative Data](image2.webp){width=90%}
+
+### Content & Rationale
+**What was visualized:** This graph represents the relationship between **Active User Sessions** and **Total Revenue** over a period of **12 months**. It uses a **Dual-Axis Line and Bar Chart** to show the correlation between traffic volume and actual conversion trends.
+
+**The Story Behind the Task:**
+I chose this visualization method because it clearly highlights the peak values in **Q4 (October–December)**. By using a **high-contrast color palette**, I was able to emphasize the outliers where engagement spiked without a proportional increase in revenue. This insight was critical for the project's conclusion, as it led to the discovery of a checkout page bottleneck that was losing us customers during high-traffic periods.
+
+---
+
+> **Technical Note:** This visualization was built using the `ggplot2` library. I focused on removing "chart junk" by simplifying the gridlines and ensuring the typography was legible for a presentation-ready finish.

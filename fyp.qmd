@@ -1,0 +1,30 @@
+---
+title: "VR Webaverse Game (Poly FYP)"
+format: html
+---
+
+## Project Overview: Virtual Campus Tour
+
+For my Final Year Project prior to entering SIT, my partner and I developed a **VR Webaverse Game** designed for Nanyang Polytechnic visitors to experience the school in a VR setting from the comfort of their home.
+
+![Nanyang Polytechnic VR Environment Preview](image1.jpg){#fig-preview fig-align="center" width="100%"}
+
+### The Problem
+Potential international students, students with mobility issues, or those with busy schedules cannot easily visit Nanyang Polytechnic (NYP) to get a "feel" for the campus culture and layout. 
+
+Static photos or 2D video tours on a website are "passive" and fail to provide a sense of scale or the feeling of actually "being there."
+
+---
+
+### Technical Implementation
+We used **Unity 3D** as the primary development engine, integrated with:
+
+* **WebXR Export Toolkit**: To convert Unity’s game logic and 3D scenes into Web-friendly formats (`.glb` or `.wbn`) that run directly in a browser.
+* **Baking & Occlusion Culling**: To pre-calculate lighting and hide non-visible objects, ensuring the large NYP campus remains performance-optimized for low-end devices.
+* **NavMesh & Physics Colliders**: To define walkable areas and "invisible walls," preventing users from clipping through buildings or falling out of the map.
+* **Universal Input Mapping**: To allow seamless control across VR controllers, mouse/keyboard, and mobile touchscreens within a single build.
+
+---
+
+### Key Results
+> "At the end of the project we managed to recreate the entire NYP campus in a VR environment that users can explore interactively from their web browsers."

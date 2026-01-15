@@ -1,0 +1,21 @@
+/* Body text settings */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* Paragraph settings */
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 1.2;
+}
+
+/* Heading font sizes */
+h1, h2 {
+  font-size: 16pt;
+}
+
+h3, h4 {
+  font-size: 14pt;
+}

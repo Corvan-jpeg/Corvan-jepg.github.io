@@ -1,0 +1,20 @@
+---
+title: "Reflection on the use of GenAI"
+---
+
+### Experience using GenAI
+
+**Tool Used:** Gemini (Google)
+
+**How it helped:**
+The GenAI tool helped me structure the `_quarto.yml` configuration and the CSS styling rules quickly. Instead of manually looking up every YAML syntax, I was able to describe the desired layout, and the AI provided the code blocks instantly. It also helped polish the descriptions for my project pages.
+
+**Benefits:**
+- **Efficiency:** It significantly reduced the time spent on "boilerplate" code.
+- **Formatting:** It helped me apply complex Markdown layouts (like floating images) correctly on the first try.
+
+**Challenges:**
+The main challenge is ensuring that the AI understands the specific file paths of my local images. I had to double-check that the image names in the code matched the files in my `imgs/` folder.
+
+**Future Outlook:**
+I believe GenAI will be an essential "co-pilot" in my future work. It allows me to focus on the content and logic while it handles the repetitive formatting and syntax debugging.
